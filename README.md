@@ -11,6 +11,14 @@ Reusable instructions and prompts for carrying a project across ChatGPT, Claude,
 
 Give the AI both this playbook URL and the project repository URL. It must read this repo as guidance and make project changes only in the project repo.
 
+## Visual quality skills
+
+The universal instructions now route visual tasks to the relevant guide. Agents using this playbook must read the selected guide before design or media work; it does not depend on an agent's native skill installer.
+
+- [Visual design](skills/visual-design/SKILL.md) — distinctive art direction, UI and visual quality checks.
+- [Cinematic motion](skills/cinematic-motion/SKILL.md) — reference images, shot planning, Google Flow prompts, interactive 3D, performance and video review.
+- [External design references](skills/SOURCES.md) — curated sources, loaded only when needed.
+
 ## Token and effort guidance
 
 The prompts tell the AI to read the short status and relevant files first, avoid dumping whole files or repeating context, and choose effort based on task complexity. Model names and effort controls differ between providers; use the closest available setting. No prompt can change the model or effort setting in the app automatically.

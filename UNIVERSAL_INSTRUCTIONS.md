@@ -27,6 +27,16 @@ This file is the shared baseline for all projects. Read it before acting, then f
 - Review delegated diffs and results yourself. Run only relevant checks; state clearly what was and wasn't verified. Integrate or document the result and update project status.
 - Agents may continue asynchronously while the user is offline, but do not assume they can self-assign unlimited work, bypass usage limits, permissions, branch protections, or required reviews. Do not merge or deploy unless the user's instructions and repository policy authorize it.
 
+## Visual quality
+
+For any task that creates or changes visual output, **read and apply the relevant local skill(s) before designing or generating assets**.
+
+- [Visual design](skills/visual-design/SKILL.md): websites, apps, games, graphics, artwork, presentations, thumbnails and interface work.
+- [Cinematic motion](skills/cinematic-motion/SKILL.md): animations, video, Google Flow prompts, cinematic websites, 3D and motion graphics. Read both guides for cinematic websites.
+- [External references](skills/SOURCES.md): optional deeper research. No external skill installs or execution are required.
+
+Use the project's art and product as the source of truth. Establish a design direction, inspect the rendered deliverable, correct visible problems, and report any review gaps. These guides apply only to relevant tasks and do not override explicit user instructions or project constraints.
+
 ## Finish clearly
 
 At a meaningful stopping point, update project status and report a concise summary, checks performed, remaining blockers, and exact branch/commit/PR details when available. If work is partial, say precisely what remains and what the next agent should do.
